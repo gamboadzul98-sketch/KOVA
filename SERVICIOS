@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KOVA | Seguridad y Climatización en Mérida</title>
+
+<meta name="description" content="Instalación de cámaras, aire acondicionado, control de acceso y hogar inteligente en Mérida. Cotiza ahora por WhatsApp.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* HEADER */
+.header{
+background:white;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0a2a5e;
+}
+
+.menu a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.menu a:hover{
+color:#1a73e8;
+}
+
+.contact{
+background:linear-gradient(90deg,#0a2a5e,#1a73e8);
+color:white;
+padding:10px 15px;
+border-radius:8px;
+font-size:14px;
+}
+
+/* HERO */
+.hero{
+background:linear-gradient(rgba(10,42,94,0.85), rgba(10,42,94,0.85)),
+url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');
+background-size:cover;
+background-position:center;
+padding:100px 50px;
+color:white;
+display:flex;
+align-items:center;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:20px;
+}
+
+.btn{
+padding:14px 22px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+margin-right:10px;
+}
+
+.btn-blue{
+background:#1a73e8;
+color:white;
+}
+
+.btn-green{
+background:#25d366;
+color:white;
+}
+
+/* SERVICIOS */
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:50px;
+}
+
+.card{
+border-radius:12px;
+overflow:hidden;
+position:relative;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-title{
+position:absolute;
+bottom:0;
+width:100%;
+background:rgba(10,42,94,0.9);
+color:white;
+text-align:center;
+padding:15px;
+font-weight:600;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:500px){
+.cards{
+grid-template-columns:1fr;
+}
+
+.hero{
+text-align:center;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+<div class="logo">KOVA</div>
+
+<div class="menu">
+<a href="#">Inicio</a>
+<a href="#">Servicios</a>
+<a href="#">Productos</a>
+<a href="#">Sobre Nosotros</a>
+<a href="#">Contacto</a>
+</div>
+
+<div class="contact">
+📞 999 415 8330 <br>
+📞 999 426 6026
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-text">
+<h1>Tecnología en Seguridad y Climatización</h1>
+<p>para tu Hogar y Negocio</p>
+
+<a href="https://wa.me/529994158330" class="btn btn-blue">Solicitar Cotización</a>
+<a href="https://wa.me/529994158330" class="btn btn-green">WhatsApp</a>
+</div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc">
+<div class="card-title">Videovigilancia</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+<div class="card-title">Aire Acondicionado</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827">
+<div class="card-title">Control de Acceso</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827">
+<div class="card-title">Hogar Inteligente</div>
+</div>
+
+</div>
+
+<!-- BOTÓN FLOTANTE -->
+<a class="whatsapp" href="https://wa.me/529994158330">💬</a>
+
+</body>
+</html>
